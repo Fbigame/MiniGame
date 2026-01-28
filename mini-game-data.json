@@ -1,0 +1,2310 @@
+{
+  "version": 77,
+  "trip": {
+    "10001": {
+      "id": 10001,
+      "name": "新手模式",
+      "desc": "芬利发明了一套特殊规则玩法，正跃跃欲试要拉你一起特训参赛！",
+      "final_monster": 0,
+      "type": 1,
+      "task_id": "",
+      "unlock_time": 1767196800
+    },
+    "10002": {
+      "id": 10002,
+      "name": "标准模式-关卡1",
+      "desc": "看来你已经准备充分。那么——比赛正式开始，迎接挑战吧！",
+      "final_monster": 50015,
+      "type": 2,
+      "task_id": "90020",
+      "unlock_time": 1767196800
+    },
+    "10003": {
+      "id": 10003,
+      "name": "标准模式-关卡2",
+      "desc": "看来你已经准备充分。那么——比赛正式开始，迎接挑战吧！",
+      "final_monster": 50022,
+      "type": 2,
+      "task_id": "90021",
+      "unlock_time": 1767196800
+    },
+    "10004": {
+      "id": 10004,
+      "name": "标准模式-关卡3",
+      "desc": "看来你已经准备充分。那么——比赛正式开始，迎接挑战吧！",
+      "final_monster": 50013,
+      "type": 2,
+      "task_id": "90022",
+      "unlock_time": 1769616000
+    },
+    "10005": {
+      "id": 10005,
+      "name": "标准模式-关卡4",
+      "desc": "看来你已经准备充分。那么——比赛正式开始，迎接挑战吧！",
+      "final_monster": 50017,
+      "type": 2,
+      "task_id": "90023",
+      "unlock_time": 1769616000
+    },
+    "10006": {
+      "id": 10006,
+      "name": "标准模式-关卡5",
+      "desc": "看来你已经准备充分。那么——比赛正式开始，迎接挑战吧！",
+      "final_monster": 50012,
+      "type": 2,
+      "task_id": "90024",
+      "unlock_time": 1769702400
+    },
+    "10007": {
+      "id": 10007,
+      "name": "标准模式-关卡6",
+      "desc": "看来你已经准备充分。那么——比赛正式开始，迎接挑战吧！",
+      "final_monster": 50014,
+      "type": 2,
+      "task_id": "90025",
+      "unlock_time": 1769702400
+    },
+    "10008": {
+      "id": 10008,
+      "name": "无尽模式",
+      "desc": "20位首领将随机登场，唯有不断尝试、灵活应对，才能突破极限，战胜所有对手。",
+      "final_monster": 0,
+      "type": 3,
+      "task_id": "",
+      "unlock_time": 1767196800
+    }
+  },
+  "trip_detail": {
+    "100001": {
+      "id": 100001,
+      "name": "新手关-小怪",
+      "type": 1,
+      "monster": 50001,
+      "hp": 200
+    },
+    "100002": {
+      "id": 100002,
+      "name": "新手关-boss",
+      "type": 2,
+      "monster": 50009,
+      "hp": 3000
+    },
+    "100003": {
+      "id": 100003,
+      "name": "标准1-小怪1",
+      "type": 1,
+      "monster": 50001,
+      "hp": 200
+    },
+    "100004": {
+      "id": 100004,
+      "name": "标准1-小怪2",
+      "type": 1,
+      "monster": 50002,
+      "hp": 300
+    },
+    "100005": {
+      "id": 100005,
+      "name": "标准1-boss3",
+      "type": 2,
+      "monster": 50009,
+      "hp": 400
+    },
+    "100006": {
+      "id": 100006,
+      "name": "标准1-boss4",
+      "type": 2,
+      "monster": 50015,
+      "hp": 600
+    },
+    "100007": {
+      "id": 100007,
+      "name": "标准2-小怪1",
+      "type": 1,
+      "monster": 50003,
+      "hp": 300
+    },
+    "100008": {
+      "id": 100008,
+      "name": "标准2-小怪2",
+      "type": 1,
+      "monster": 50004,
+      "hp": 400
+    },
+    "100009": {
+      "id": 100009,
+      "name": "标准2-boss3",
+      "type": 2,
+      "monster": 50016,
+      "hp": 750
+    },
+    "100010": {
+      "id": 100010,
+      "name": "标准2-boss4",
+      "type": 2,
+      "monster": 50022,
+      "hp": 1000
+    },
+    "100011": {
+      "id": 100011,
+      "name": "标准3-小怪1",
+      "type": 1,
+      "monster": 50001,
+      "hp": 300
+    },
+    "100012": {
+      "id": 100012,
+      "name": "标准3-小怪2",
+      "type": 1,
+      "monster": 50003,
+      "hp": 400
+    },
+    "100013": {
+      "id": 100013,
+      "name": "标准3-boss3",
+      "type": 2,
+      "monster": 50019,
+      "hp": 850
+    },
+    "100014": {
+      "id": 100014,
+      "name": "标准3-boss4",
+      "type": 2,
+      "monster": 50013,
+      "hp": 1200
+    },
+    "100015": {
+      "id": 100015,
+      "name": "标准4-小怪1",
+      "type": 1,
+      "monster": 50002,
+      "hp": 300
+    },
+    "100016": {
+      "id": 100016,
+      "name": "标准4-小怪2",
+      "type": 1,
+      "monster": 50004,
+      "hp": 400
+    },
+    "100017": {
+      "id": 100017,
+      "name": "标准4-boss3",
+      "type": 2,
+      "monster": 50020,
+      "hp": 1200
+    },
+    "100018": {
+      "id": 100018,
+      "name": "标准4-boss4",
+      "type": 2,
+      "monster": 50017,
+      "hp": 2000
+    },
+    "100019": {
+      "id": 100019,
+      "name": "标准5-小怪1",
+      "type": 1,
+      "monster": 50001,
+      "hp": 300
+    },
+    "100020": {
+      "id": 100020,
+      "name": "标准5-小怪2",
+      "type": 1,
+      "monster": 50004,
+      "hp": 400
+    },
+    "100021": {
+      "id": 100021,
+      "name": "标准5-boss3",
+      "type": 2,
+      "monster": 50008,
+      "hp": 1500
+    },
+    "100022": {
+      "id": 100022,
+      "name": "标准5-boss4",
+      "type": 2,
+      "monster": 50018,
+      "hp": 2000
+    },
+    "100023": {
+      "id": 100023,
+      "name": "标准5-boss5",
+      "type": 2,
+      "monster": 50012,
+      "hp": 3000
+    },
+    "100024": {
+      "id": 100024,
+      "name": "标准6-小怪1",
+      "type": 1,
+      "monster": 50002,
+      "hp": 300
+    },
+    "100025": {
+      "id": 100025,
+      "name": "标准6-小怪2",
+      "type": 1,
+      "monster": 50003,
+      "hp": 400
+    },
+    "100026": {
+      "id": 100026,
+      "name": "标准6-boss3",
+      "type": 2,
+      "monster": 50024,
+      "hp": 1500
+    },
+    "100027": {
+      "id": 100027,
+      "name": "标准6-boss4",
+      "type": 2,
+      "monster": 50023,
+      "hp": 3000
+    },
+    "100028": {
+      "id": 100028,
+      "name": "标准6-boss5",
+      "type": 2,
+      "monster": 50014,
+      "hp": 5000
+    },
+    "100029": {
+      "id": 100029,
+      "name": "无尽-boss1",
+      "type": 2,
+      "monster": -1,
+      "hp": 300
+    },
+    "100030": {
+      "id": 100030,
+      "name": "无尽-boss2",
+      "type": 2,
+      "monster": -1,
+      "hp": 500
+    },
+    "100031": {
+      "id": 100031,
+      "name": "无尽-boss3",
+      "type": 2,
+      "monster": -1,
+      "hp": 1000
+    },
+    "100032": {
+      "id": 100032,
+      "name": "无尽-boss4",
+      "type": 2,
+      "monster": -1,
+      "hp": 1500
+    },
+    "100033": {
+      "id": 100033,
+      "name": "无尽-boss5",
+      "type": 2,
+      "monster": -1,
+      "hp": 2000
+    },
+    "100034": {
+      "id": 100034,
+      "name": "无尽-boss6",
+      "type": 2,
+      "monster": -1,
+      "hp": 2500
+    },
+    "100035": {
+      "id": 100035,
+      "name": "无尽-boss7",
+      "type": 2,
+      "monster": -1,
+      "hp": 5000
+    },
+    "100036": {
+      "id": 100036,
+      "name": "无尽-boss8",
+      "type": 2,
+      "monster": -1,
+      "hp": 10000
+    },
+    "100037": {
+      "id": 100037,
+      "name": "无尽-boss9",
+      "type": 2,
+      "monster": -1,
+      "hp": 25000
+    },
+    "100038": {
+      "id": 100038,
+      "name": "无尽-boss10",
+      "type": 2,
+      "monster": -1,
+      "hp": 100000
+    },
+    "100039": {
+      "id": 100039,
+      "name": "无尽-boss11",
+      "type": 2,
+      "monster": -1,
+      "hp": 250000
+    },
+    "100040": {
+      "id": 100040,
+      "name": "无尽-boss12",
+      "type": 2,
+      "monster": -1,
+      "hp": 250000
+    },
+    "100041": {
+      "id": 100041,
+      "name": "无尽-boss13",
+      "type": 2,
+      "monster": -1,
+      "hp": 500000
+    },
+    "100042": {
+      "id": 100042,
+      "name": "无尽-boss14",
+      "type": 2,
+      "monster": -1,
+      "hp": 750000
+    },
+    "100043": {
+      "id": 100043,
+      "name": "无尽-boss15",
+      "type": 2,
+      "monster": -1,
+      "hp": 1000000
+    },
+    "100044": {
+      "id": 100044,
+      "name": "无尽-boss16",
+      "type": 2,
+      "monster": -1,
+      "hp": 1250000
+    },
+    "100045": {
+      "id": 100045,
+      "name": "无尽-boss17",
+      "type": 2,
+      "monster": -1,
+      "hp": 2500000
+    },
+    "100046": {
+      "id": 100046,
+      "name": "无尽-boss18",
+      "type": 2,
+      "monster": -1,
+      "hp": 5000000
+    },
+    "100047": {
+      "id": 100047,
+      "name": "无尽-boss19",
+      "type": 2,
+      "monster": -1,
+      "hp": 7500000
+    },
+    "100048": {
+      "id": 100048,
+      "name": "无尽-boss20",
+      "type": 2,
+      "monster": -1,
+      "hp": 10000000
+    }
+  },
+  "hero": {
+    "20001": {
+      "id": 20001,
+      "name": "芬利·莫格顿爵士",
+      "hp": 20,
+      "power": 4,
+      "coin": 0,
+      "equip_cnt": 6,
+      "desc": "法力水晶+1，牌库由更多的鱼人牌组成",
+      "hero_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700233961_3c17b9798f.png",
+      "hero_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700196086_488fd8a40a.png"
+    },
+    "20002": {
+      "id": 20002,
+      "name": "伊莉斯·逐星",
+      "hp": 20,
+      "power": 3,
+      "coin": 5,
+      "equip_cnt": 6,
+      "desc": "开局额外获得5金币，牌库由更多的机械牌组成",
+      "hero_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700279177_c3e8174669.png",
+      "hero_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700196076_532255e05d.png"
+    },
+    "20003": {
+      "id": 20003,
+      "name": "布莱恩·铜须",
+      "hp": 20,
+      "power": 3,
+      "coin": 0,
+      "equip_cnt": 6,
+      "desc": "开局随机装备1个饰品，牌库由更多的野兽牌组成",
+      "hero_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700278724_59e82a4ed1.png",
+      "hero_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700196105_e648a1cfa5.png"
+    },
+    "20004": {
+      "id": 20004,
+      "name": "雷诺·杰克逊",
+      "hp": 25,
+      "power": 3,
+      "coin": 0,
+      "equip_cnt": 6,
+      "desc": "初始生命值为25，牌库由更多的龙牌组成",
+      "hero_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257322_79a979d488.png",
+      "hero_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700196063_161388c34a.png"
+    },
+    "20005": {
+      "id": 20005,
+      "name": "虚灵大盗拉法姆",
+      "hp": 15,
+      "power": 3,
+      "coin": 0,
+      "equip_cnt": 7,
+      "desc": "饰品槽位+1，初始生命值为15，牌库完美平衡",
+      "hero_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700278986_04ec12869f.png",
+      "hero_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700196095_2214f96c5e.png"
+    }
+  },
+  "card": {
+    "30001": {
+      "id": 30001,
+      "name": "融合怪",
+      "race": 6,
+      "point": 51,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852985527_3fadf9fca3.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852985497_3fadf9fca3.png",
+      "hover_desc": "攻击力+0，但能凑最佳牌型"
+    },
+    "30002": {
+      "id": 30002,
+      "name": "融合怪",
+      "race": 5,
+      "point": 50,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852985527_3fadf9fca3.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852985497_3fadf9fca3.png",
+      "hover_desc": "攻击力+0，但能凑最佳牌型"
+    },
+    "30003": {
+      "id": 30003,
+      "name": "江河弹跳鱼",
+      "race": 2,
+      "point": 1,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852689669_4a47a0db6e.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852740468_4a47a0db6e.png",
+      "hover_desc": "攻击力+1"
+    },
+    "30004": {
+      "id": 30004,
+      "name": "进化始祖",
+      "race": 2,
+      "point": 2,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852691909_fb5c81ed3a.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852742318_fb5c81ed3a.png",
+      "hover_desc": "攻击力+2"
+    },
+    "30005": {
+      "id": 30005,
+      "name": "寻宝鱼人",
+      "race": 2,
+      "point": 3,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852692169_10fb15c772.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852742540_10fb15c772.png",
+      "hover_desc": "攻击力+3"
+    },
+    "30006": {
+      "id": 30006,
+      "name": "滩涂跳跳鱼",
+      "race": 2,
+      "point": 4,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852692560_09dd8c2662.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852742889_09dd8c2662.png",
+      "hover_desc": "攻击力+4"
+    },
+    "30007": {
+      "id": 30007,
+      "name": "温泉鱼人",
+      "race": 2,
+      "point": 5,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852693092_8266e4bfed.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852743102_8266e4bfed.png",
+      "hover_desc": "攻击力+5"
+    },
+    "30008": {
+      "id": 30008,
+      "name": "合唱鱼人",
+      "race": 2,
+      "point": 6,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852693531_f19c908512.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852743305_f19c908512.png",
+      "hover_desc": "攻击力+6"
+    },
+    "30009": {
+      "id": 30009,
+      "name": "老巨鳍",
+      "race": 2,
+      "point": 7,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852693783_9eb9cd58b9.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852743832_9eb9cd58b9.png",
+      "hover_desc": "攻击力+7"
+    },
+    "30010": {
+      "id": 30010,
+      "name": "鱼人蟊贼",
+      "race": 2,
+      "point": 8,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852694290_602e8f042f.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852744189_602e8f042f.png",
+      "hover_desc": "攻击力+8"
+    },
+    "30011": {
+      "id": 30011,
+      "name": "飞火流星·芬杰",
+      "race": 2,
+      "point": 9,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852694683_7afbb16026.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852744403_7afbb16026.png",
+      "hover_desc": "攻击力+9"
+    },
+    "30012": {
+      "id": 30012,
+      "name": "小瞎眼",
+      "race": 2,
+      "point": 10,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852690190_586e508f16.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852740858_586e508f16.png",
+      "hover_desc": "攻击力+10"
+    },
+    "30013": {
+      "id": 30013,
+      "name": "老瞎眼",
+      "race": 2,
+      "point": 11,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852690725_59b2900aa0.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852741070_59b2900aa0.png",
+      "hover_desc": "攻击力+11"
+    },
+    "30014": {
+      "id": 30014,
+      "name": "拜戈尔格国王",
+      "race": 2,
+      "point": 12,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852691129_9eb60bc8bf.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852741287_9eb60bc8bf.png",
+      "hover_desc": "攻击力+12"
+    },
+    "30015": {
+      "id": 30015,
+      "name": "玛润",
+      "race": 2,
+      "point": 13,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852691510_c00b575577.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852741840_c00b575577.png",
+      "hover_desc": "攻击力+13"
+    },
+    "30016": {
+      "id": 30016,
+      "name": "微光护卫者",
+      "race": 3,
+      "point": 1,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852582785_4a47a0db6e.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852715796_4a47a0db6e.png",
+      "hover_desc": "攻击力+1"
+    },
+    "30017": {
+      "id": 30017,
+      "name": "错巢龙崽",
+      "race": 3,
+      "point": 2,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852585155_fb5c81ed3a.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852717509_fb5c81ed3a.png",
+      "hover_desc": "攻击力+2"
+    },
+    "30018": {
+      "id": 30018,
+      "name": "泰蕾苟萨",
+      "race": 3,
+      "point": 3,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852585704_10fb15c772.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852717888_10fb15c772.png",
+      "hover_desc": "攻击力+3"
+    },
+    "30019": {
+      "id": 30019,
+      "name": "护植绿龙",
+      "race": 3,
+      "point": 4,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852586191_09dd8c2662.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852718357_09dd8c2662.png",
+      "hover_desc": "攻击力+4"
+    },
+    "30020": {
+      "id": 30020,
+      "name": "深蓝刃鳞龙兽",
+      "race": 3,
+      "point": 5,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852586650_8266e4bfed.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852718579_8266e4bfed.png",
+      "hover_desc": "攻击力+5"
+    },
+    "30021": {
+      "id": 30021,
+      "name": "无私的观光客",
+      "race": 3,
+      "point": 6,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852587034_f19c908512.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852718919_f19c908512.png",
+      "hover_desc": "攻击力+6"
+    },
+    "30022": {
+      "id": 30022,
+      "name": "黑曜石掠夺者",
+      "race": 3,
+      "point": 7,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852587506_9eb9cd58b9.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852719263_9eb9cd58b9.png",
+      "hover_desc": "攻击力+7"
+    },
+    "30023": {
+      "id": 30023,
+      "name": "火铸唤魔师",
+      "race": 3,
+      "point": 8,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852587885_602e8f042f.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852719471_602e8f042f.png",
+      "hover_desc": "攻击力+8"
+    },
+    "30024": {
+      "id": 30024,
+      "name": "亮铜之翼",
+      "race": 3,
+      "point": 9,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852650200_7afbb16026.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852719977_7afbb16026.png",
+      "hover_desc": "攻击力+9"
+    },
+    "30025": {
+      "id": 30025,
+      "name": "窜逃的黑翼龙",
+      "race": 3,
+      "point": 10,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852583395_586e508f16.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852716021_586e508f16.png",
+      "hover_desc": "攻击力+10"
+    },
+    "30026": {
+      "id": 30026,
+      "name": "奥妮克希亚",
+      "race": 3,
+      "point": 11,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852583848_59b2900aa0.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852716404_59b2900aa0.png",
+      "hover_desc": "攻击力+11"
+    },
+    "30027": {
+      "id": 30027,
+      "name": "死亡之翼",
+      "race": 3,
+      "point": 12,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852584367_9eb60bc8bf.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852716644_9eb60bc8bf.png",
+      "hover_desc": "攻击力+12"
+    },
+    "30028": {
+      "id": 30028,
+      "name": "阿莱克丝塔萨",
+      "race": 3,
+      "point": 13,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852584767_c00b575577.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852717160_c00b575577.png",
+      "hover_desc": "攻击力+13"
+    },
+    "30029": {
+      "id": 30029,
+      "name": "雄斑虎",
+      "race": 1,
+      "point": 1,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852659885_4a47a0db6e.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852729071_4a47a0db6e.png",
+      "hover_desc": "攻击力+1"
+    },
+    "30030": {
+      "id": 30030,
+      "name": "迅猛龙长老",
+      "race": 1,
+      "point": 2,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852662269_fb5c81ed3a.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852731067_fb5c81ed3a.png",
+      "hover_desc": "攻击力+2"
+    },
+    "30031": {
+      "id": 30031,
+      "name": "机变甲虫",
+      "race": 1,
+      "point": 3,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852662732_10fb15c772.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852731415_10fb15c772.png",
+      "hover_desc": "攻击力+3"
+    },
+    "30032": {
+      "id": 30032,
+      "name": "魔刃豹",
+      "race": 1,
+      "point": 4,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852663139_09dd8c2662.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852731799_09dd8c2662.png",
+      "hover_desc": "攻击力+4"
+    },
+    "30033": {
+      "id": 30033,
+      "name": "宽厚的驼鹿",
+      "race": 1,
+      "point": 5,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852663569_8266e4bfed.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852732137_8266e4bfed.png",
+      "hover_desc": "攻击力+5"
+    },
+    "30034": {
+      "id": 30034,
+      "name": "熊妈妈",
+      "race": 1,
+      "point": 6,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852663953_f19c908512.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852732615_f19c908512.png",
+      "hover_desc": "攻击力+6"
+    },
+    "30035": {
+      "id": 30035,
+      "name": "砮皂",
+      "race": 1,
+      "point": 7,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852664469_9eb9cd58b9.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852732999_9eb9cd58b9.png",
+      "hover_desc": "攻击力+7"
+    },
+    "30036": {
+      "id": 30036,
+      "name": "暴龙王克鲁什",
+      "race": 1,
+      "point": 8,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852664695_602e8f042f.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852733522_602e8f042f.png",
+      "hover_desc": "攻击力+8"
+    },
+    "30037": {
+      "id": 30037,
+      "name": "乌索尔",
+      "race": 1,
+      "point": 9,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852665060_7afbb16026.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852733743_7afbb16026.png",
+      "hover_desc": "攻击力+9"
+    },
+    "30038": {
+      "id": 30038,
+      "name": "穆克拉先生",
+      "race": 1,
+      "point": 10,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852660216_586e508f16.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852729429_586e508f16.png",
+      "hover_desc": "攻击力+10"
+    },
+    "30039": {
+      "id": 30039,
+      "name": "托尔托拉",
+      "race": 1,
+      "point": 11,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852660742_59b2900aa0.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852729836_59b2900aa0.png",
+      "hover_desc": "攻击力+11"
+    },
+    "30040": {
+      "id": 30040,
+      "name": "吞世巨虫戈姆",
+      "race": 1,
+      "point": 12,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852661270_9eb60bc8bf.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852730215_9eb60bc8bf.png",
+      "hover_desc": "攻击力+12"
+    },
+    "30041": {
+      "id": 30041,
+      "name": "泰拉图斯",
+      "race": 1,
+      "point": 13,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852661791_c00b575577.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852730540_c00b575577.png",
+      "hover_desc": "攻击力+13"
+    },
+    "30042": {
+      "id": 30042,
+      "name": "吵吵机器人",
+      "race": 4,
+      "point": 1,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852427079_4a47a0db6e.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852704134_4a47a0db6e.png",
+      "hover_desc": "攻击力+1"
+    },
+    "30043": {
+      "id": 30043,
+      "name": "吵吵模组",
+      "race": 4,
+      "point": 2,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852429178_fb5c81ed3a.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852705856_fb5c81ed3a.png",
+      "hover_desc": "攻击力+2"
+    },
+    "30044": {
+      "id": 30044,
+      "name": "偏折机器人",
+      "race": 4,
+      "point": 3,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852429683_10fb15c772.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852706203_10fb15c772.png",
+      "hover_desc": "攻击力+3"
+    },
+    "30045": {
+      "id": 30045,
+      "name": "增援系统",
+      "race": 4,
+      "point": 4,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852430164_09dd8c2662.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852706592_09dd8c2662.png",
+      "hover_desc": "攻击力+4"
+    },
+    "30046": {
+      "id": 30046,
+      "name": "手风琴机器人",
+      "race": 4,
+      "point": 5,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852430546_8266e4bfed.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852706926_8266e4bfed.png",
+      "hover_desc": "攻击力+5"
+    },
+    "30047": {
+      "id": 30047,
+      "name": "科技元素体",
+      "race": 4,
+      "point": 6,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852430888_f19c908512.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852707388_f19c908512.png",
+      "hover_desc": "攻击力+6"
+    },
+    "30048": {
+      "id": 30048,
+      "name": "烈焰巨兽",
+      "race": 4,
+      "point": 7,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852431446_9eb9cd58b9.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852707737_9eb9cd58b9.png",
+      "hover_desc": "攻击力+7"
+    },
+    "30049": {
+      "id": 30049,
+      "name": "雷神",
+      "race": 4,
+      "point": 8,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852431696_602e8f042f.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852708083_602e8f042f.png",
+      "hover_desc": "攻击力+8"
+    },
+    "30050": {
+      "id": 30050,
+      "name": "心能魔像",
+      "race": 4,
+      "point": 9,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852432098_7afbb16026.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852708580_7afbb16026.png",
+      "hover_desc": "攻击力+9"
+    },
+    "30051": {
+      "id": 30051,
+      "name": "机械克苏恩",
+      "race": 4,
+      "point": 10,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852427689_586e508f16.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852704367_586e508f16.png",
+      "hover_desc": "攻击力+10"
+    },
+    "30052": {
+      "id": 30052,
+      "name": "魔能机甲",
+      "race": 4,
+      "point": 11,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852428116_59b2900aa0.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852704714_59b2900aa0.png",
+      "hover_desc": "攻击力+11"
+    },
+    "30053": {
+      "id": 30053,
+      "name": "发条巨人",
+      "race": 4,
+      "point": 12,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852428404_9eb60bc8bf.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852705112_9eb60bc8bf.png",
+      "hover_desc": "攻击力+12"
+    },
+    "30054": {
+      "id": 30054,
+      "name": "砰砰飞车",
+      "race": 4,
+      "point": 13,
+      "card_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852428801_c00b575577.png",
+      "egg_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767852705583_c00b575577.png",
+      "hover_desc": "攻击力+13"
+    }
+  },
+  "pattern": {
+    "40001": {
+      "id": 40001,
+      "name": "同花五条",
+      "multiply": 9,
+      "add": 120,
+      "pattern_desc": "5张牌攻击力相同，且均为同一种族。",
+      "is_sp": 1,
+      "pattern_url": ""
+    },
+    "40002": {
+      "id": 40002,
+      "name": "同花葫芦",
+      "multiply": 6,
+      "add": 100,
+      "pattern_desc": "3张同攻击力牌 + 2张另一同攻击力牌，全部5张为同一种族。",
+      "is_sp": 1,
+      "pattern_url": ""
+    },
+    "40003": {
+      "id": 40003,
+      "name": "五条",
+      "multiply": 8,
+      "add": 90,
+      "pattern_desc": "5张牌攻击力全部相同。",
+      "is_sp": 1,
+      "pattern_url": ""
+    },
+    "40004": {
+      "id": 40004,
+      "name": "同花顺",
+      "multiply": 8,
+      "add": 80,
+      "pattern_desc": "5张牌类型相同，且攻击力数字连续。",
+      "is_sp": 0,
+      "pattern_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768379784598_6ad3e4ede5.png"
+    },
+    "40005": {
+      "id": 40005,
+      "name": "四条",
+      "multiply": 7,
+      "add": 70,
+      "pattern_desc": "包含至少4张相同攻击力的牌。",
+      "is_sp": 0,
+      "pattern_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768379784356_bf6d8d6e48.png"
+    },
+    "40006": {
+      "id": 40006,
+      "name": "葫芦",
+      "multiply": 4,
+      "add": 60,
+      "pattern_desc": "3张同攻击力牌 + 2张另一同攻击力牌。",
+      "is_sp": 0,
+      "pattern_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260127\\/1769515593537_f562d886ce.png"
+    },
+    "40007": {
+      "id": 40007,
+      "name": "同花",
+      "multiply": 4,
+      "add": 50,
+      "pattern_desc": "5张牌类型全部相同。",
+      "is_sp": 0,
+      "pattern_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768379784625_102597e50f.png"
+    },
+    "40008": {
+      "id": 40008,
+      "name": "顺子",
+      "multiply": 4,
+      "add": 40,
+      "pattern_desc": "5张牌攻击力数字连续。",
+      "is_sp": 0,
+      "pattern_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768379784576_5414b0f161.png"
+    },
+    "40009": {
+      "id": 40009,
+      "name": "三连",
+      "multiply": 3,
+      "add": 30,
+      "pattern_desc": "包含至少3张相同攻击力的牌。",
+      "is_sp": 0,
+      "pattern_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768379784289_fe6d5ca962.png"
+    },
+    "40010": {
+      "id": 40010,
+      "name": "两对",
+      "multiply": 2,
+      "add": 20,
+      "pattern_desc": "包含至少两个对子。",
+      "is_sp": 0,
+      "pattern_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768379784340_7ac08c5b41.png"
+    },
+    "40011": {
+      "id": 40011,
+      "name": "对子",
+      "multiply": 2,
+      "add": 20,
+      "pattern_desc": "包含至少2张相同攻击力的牌。",
+      "is_sp": 0,
+      "pattern_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768379784303_994408893e.png"
+    },
+    "40012": {
+      "id": 40012,
+      "name": "高牌",
+      "multiply": 1,
+      "add": 10,
+      "pattern_desc": "不满足以上任何牌型，结算所有牌中攻击力最高的一张。",
+      "is_sp": 0,
+      "pattern_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768379784268_6255a0e739.png"
+    }
+  },
+  "monster": {
+    "50001": {
+      "id": 50001,
+      "name": "私房主厨",
+      "multiply": 1,
+      "attack": 5,
+      "abilities": [],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700278775_f536543baa.png",
+      "levels_url": ""
+    },
+    "50002": {
+      "id": 50002,
+      "name": "古墓捣蛋鬼",
+      "multiply": 1,
+      "attack": 5,
+      "abilities": [],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700233820_3373296261.png",
+      "levels_url": ""
+    },
+    "50003": {
+      "id": 50003,
+      "name": "刺头吹笛人",
+      "multiply": 1,
+      "attack": 5,
+      "abilities": [],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700233748_2742846fe2.png",
+      "levels_url": ""
+    },
+    "50004": {
+      "id": 50004,
+      "name": "船难海贼",
+      "multiply": 1,
+      "attack": 5,
+      "abilities": [],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700234217_101352d15e.png",
+      "levels_url": ""
+    },
+    "50005": {
+      "id": 50005,
+      "name": "菌菇术士弗洛格尔",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60001
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700234183_8222624129.png",
+      "levels_url": ""
+    },
+    "50006": {
+      "id": 50006,
+      "name": "强化机器人",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60002
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257649_c30c03a32d.png",
+      "levels_url": ""
+    },
+    "50007": {
+      "id": 50007,
+      "name": "鼠王",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60003
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700278809_58d19e8381.png",
+      "levels_url": ""
+    },
+    "50008": {
+      "id": 50008,
+      "name": "诺兹多姆",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60004
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257636_f22f186001.png",
+      "levels_url": ""
+    },
+    "50009": {
+      "id": 50009,
+      "name": "至尊盗王拉法姆",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60005
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700514450_418b06db7a.png",
+      "levels_url": ""
+    },
+    "50010": {
+      "id": 50010,
+      "name": "挂机的阿凯",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60006
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700233738_ec275c0632.png",
+      "levels_url": ""
+    },
+    "50011": {
+      "id": 50011,
+      "name": "郭雅夫人",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60007
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700233837_563e6f68b2.png",
+      "levels_url": ""
+    },
+    "50012": {
+      "id": 50012,
+      "name": "希尔瓦娜斯",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60008
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700278789_91ca342a4b.png",
+      "levels_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767701441655_1cce53a5ff.png"
+    },
+    "50013": {
+      "id": 50013,
+      "name": "穆克拉",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60009
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257287_f1105be654.png",
+      "levels_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767701441690_f1105be654.png"
+    },
+    "50014": {
+      "id": 50014,
+      "name": "死亡之翼",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60010
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700278795_2adcd80b6a.png",
+      "levels_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767701441706_2adcd80b6a.png"
+    },
+    "50015": {
+      "id": 50015,
+      "name": "帕奇维克",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60011
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257316_3449651fbd.png",
+      "levels_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767701441680_3449651fbd.png"
+    },
+    "50016": {
+      "id": 50016,
+      "name": "贸易亲王加里维克斯",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60012
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257307_5385808372.png",
+      "levels_url": ""
+    },
+    "50017": {
+      "id": 50017,
+      "name": "艾萨拉女王",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60013
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700233766_a0544d3824.png",
+      "levels_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767701441699_66b3468445.png"
+    },
+    "50018": {
+      "id": 50018,
+      "name": "奥拉基尔",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60014
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700233849_540763590c.png",
+      "levels_url": ""
+    },
+    "50019": {
+      "id": 50019,
+      "name": "吉恩·格雷迈恩",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60015
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700234198_e40430472e.png",
+      "levels_url": ""
+    },
+    "50020": {
+      "id": 50020,
+      "name": "噬月者巴库",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60016
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257583_df6c337a0b.png",
+      "levels_url": ""
+    },
+    "50021": {
+      "id": 50021,
+      "name": "堕落的乔治",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60017
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257265_a7ffd37ecb.png",
+      "levels_url": ""
+    },
+    "50022": {
+      "id": 50022,
+      "name": "吞噬者穆坦努斯",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60018
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700278802_083a3e9d44.png",
+      "levels_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767701441671_76c0d321a5.png"
+    },
+    "50023": {
+      "id": 50023,
+      "name": "蛇眼",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60019
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257770_827fc67b17.png",
+      "levels_url": ""
+    },
+    "50024": {
+      "id": 50024,
+      "name": "米尔豪斯·法力风暴",
+      "multiply": 2,
+      "attack": 5,
+      "abilities": [
+        60020
+      ],
+      "url": "https:\\/\\/hs.res.netease.com\\/images\\/20260106\\/1767700257298_b0e73264c3.png",
+      "levels_url": ""
+    }
+  },
+  "ability": {
+    "60001": {
+      "id": 60001,
+      "name": "愿者上钩",
+      "value": "{\"a\": 2}",
+      "desc": "所有鱼人牌造成的伤害不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769497_8222624129.png",
+      "skill_ur": ""
+    },
+    "60002": {
+      "id": 60002,
+      "name": "强化阻止",
+      "value": "{\"a\": 4}",
+      "desc": "所有机械牌造成的伤害不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769720_c30c03a32d.png",
+      "skill_ur": ""
+    },
+    "60003": {
+      "id": 60003,
+      "name": "野兽之王",
+      "value": "{\"a\": 1}",
+      "desc": "所有野兽牌造成的伤害不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769876_58d19e8381.png",
+      "skill_ur": ""
+    },
+    "60004": {
+      "id": 60004,
+      "name": "洞察未来",
+      "value": "{\"a\": 3}",
+      "desc": "所有龙牌造成的伤害不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769570_f22f186001.png",
+      "skill_ur": ""
+    },
+    "60005": {
+      "id": 60005,
+      "name": "归我了",
+      "value": "{\"a\": 2}",
+      "desc": "手牌上限-2",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769553_418b06db7a.png",
+      "skill_ur": ""
+    },
+    "60006": {
+      "id": 60006,
+      "name": "挂机成瘾",
+      "value": "{\"a\": 2}",
+      "desc": "前2次出牌造成的伤害不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769208_272a52305d.png",
+      "skill_ur": ""
+    },
+    "60007": {
+      "id": 60007,
+      "name": "高效谈判",
+      "value": "{\"a\": 5}",
+      "desc": "每次必须出5张牌",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769224_53c64b35d7.png",
+      "skill_ur": ""
+    },
+    "60008": {
+      "id": 60008,
+      "name": "摧毁灵魂",
+      "value": "{}",
+      "desc": "摧毁你的法力水晶",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765770089_91ca342a4b.png",
+      "skill_ur": ""
+    },
+    "60009": {
+      "id": 60009,
+      "name": "香蕉明猩",
+      "value": "{\"a\": 2, \"b\": [30003, 30016, 30029, 30042]}",
+      "desc": "每次出牌后，将2张攻击力为1的牌加入手牌",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769587_f1105be654.png",
+      "skill_ur": ""
+    },
+    "60010": {
+      "id": 60010,
+      "name": "万物尽焚！",
+      "value": "{\"a\": 10}",
+      "desc": "所有攻击力大于10的牌造成的伤害不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765770060_2adcd80b6a.png",
+      "skill_ur": ""
+    },
+    "60011": {
+      "id": 60011,
+      "name": "缝合完毕",
+      "value": "{\"a\": 0.5}",
+      "desc": "只会受到一半的伤害值",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769775_3449651fbd.png",
+      "skill_ur": ""
+    },
+    "60012": {
+      "id": 60012,
+      "name": "理财之道",
+      "value": "{\"a\": 1, \"b\": 1}",
+      "desc": "每打出一张牌，就失去1金币，可负债",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769539_5385808372.png",
+      "skill_ur": ""
+    },
+    "60013": {
+      "id": 60013,
+      "name": "娜迦远征",
+      "value": "{\"a\": 2, \"b\": 3}",
+      "desc": "前2次出牌必须出3张牌",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769167_66b3468445.png",
+      "skill_ur": ""
+    },
+    "60014": {
+      "id": 60014,
+      "name": "随风而行",
+      "value": "{}",
+      "desc": "打出已打出过的牌型时，该牌型造成的伤害不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769199_540763590c.png",
+      "skill_ur": ""
+    },
+    "60015": {
+      "id": 60015,
+      "name": "偶数之王",
+      "value": "{}",
+      "desc": "所有偶数攻击力牌造成的伤害不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769460_29ff89b4ac.png",
+      "skill_ur": ""
+    },
+    "60016": {
+      "id": 60016,
+      "name": "奇数之王",
+      "value": "{}",
+      "desc": "所有奇数攻击力牌造成的伤害不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769957_a9b5b9a8bb.png",
+      "skill_ur": ""
+    },
+    "60017": {
+      "id": 60017,
+      "name": "圣光恩泽",
+      "value": "{}",
+      "desc": "所有牌型加分不计入伤害统计",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769185_1d47542360.png",
+      "skill_ur": ""
+    },
+    "60018": {
+      "id": 60018,
+      "name": "吞噬",
+      "value": "{\"a\": 3}",
+      "desc": "每次出牌后弃掉牌库中的3张牌",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765770264_63a1880578.png",
+      "skill_ur": ""
+    },
+    "60019": {
+      "id": 60019,
+      "name": "好运当投",
+      "value": "{}",
+      "desc": "摧毁你的2个饰品，赢得对战后获得的金币翻倍",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769891_827fc67b17.png",
+      "skill_ur": ""
+    },
+    "60020": {
+      "id": 60020,
+      "name": "法力风暴",
+      "value": "{}",
+      "desc": "下次商店刷新消耗+1金币，饰品售价改为4金币",
+      "skill_url_thumb": "https:\\/\\/hs.res.netease.com\\/images\\/20260107\\/1767765769216_fe9ba27983.png",
+      "skill_ur": ""
+    }
+  },
+  "equipage": {
+    "70001": {
+      "id": 70001,
+      "name": "全能辅食",
+      "type": 2,
+      "race": 1,
+      "price": 9,
+      "value": "{\"b\": 0.1, \"c\": 1}",
+      "desc": "每打出过1张野兽牌，获得X0.1倍率（当前为Xn倍率）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862671065_c7c013091e.png"
+    },
+    "70002": {
+      "id": 70002,
+      "name": "幸运猫咪",
+      "type": 2,
+      "race": 1,
+      "price": 7,
+      "value": "{\"b\": 2}",
+      "desc": "每弃掉1张野兽牌，结算时每张野兽获得+2攻击力（当前为+n攻击力）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862671828_8c533f0dac.png"
+    },
+    "70003": {
+      "id": 70003,
+      "name": "猛虎雕像",
+      "type": 2,
+      "race": 1,
+      "price": 7,
+      "value": "{\"a\": 2}",
+      "desc": "打出的野兽牌攻击力结算两次",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862672999_144922afd5.png"
+    },
+    "70004": {
+      "id": 70004,
+      "name": "牺牲祭坛",
+      "type": 1,
+      "race": 1,
+      "price": 3,
+      "value": "{\"a\": 1, \"b\": 1}",
+      "desc": "每弃掉1张野兽牌，弃掉牌库中1张其他类型的牌",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862672662_40007de74e.png"
+    },
+    "70005": {
+      "id": 70005,
+      "name": "科多兽皮袋",
+      "type": 1,
+      "race": 1,
+      "price": 3,
+      "value": "{\"a\": 1, \"b\": 2}",
+      "desc": "每弃掉1张野兽牌，牌库中添加2张相同的野兽牌",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862673527_a600dead51.png"
+    },
+    "70006": {
+      "id": 70006,
+      "name": "泣血之心",
+      "type": 1,
+      "race": 1,
+      "price": 3,
+      "value": "{\"a\": 3}",
+      "desc": "受到伤害后抽3张牌，弃掉其中的非野兽的牌",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862672316_fc38f42fbd.png"
+    },
+    "70007": {
+      "id": 70007,
+      "name": "镀金船锚",
+      "type": 1,
+      "race": 5,
+      "price": 5,
+      "value": "{\"a\": 2}",
+      "desc": "每拥有1金币，攻击力+2（当前为+n攻击力）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862673987_1e5fc288ba.png"
+    },
+    "70008": {
+      "id": 70008,
+      "name": "回收标签",
+      "type": 1,
+      "race": 1,
+      "price": 5,
+      "value": "{\"b\": 0.1, \"c\": 1}",
+      "desc": "每弃掉1张野兽牌，获得X0.1倍率（当前为Xn倍率）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862671442_14c4929549.png"
+    },
+    "70009": {
+      "id": 70009,
+      "name": "玉珑标签",
+      "type": 2,
+      "race": 3,
+      "price": 7,
+      "value": "{\"a\": 10}",
+      "desc": "若手牌中只有龙牌，则倍率×10",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862646080_ba6b95c281.png"
+    },
+    "70010": {
+      "id": 70010,
+      "name": "青铜龙时钟",
+      "type": 2,
+      "race": 3,
+      "price": 7,
+      "value": "{\"a\": 10}",
+      "desc": "每打出过1张龙牌，获得+10攻击力（当前为+n攻击力）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862646902_9d85f04ec4.png"
+    },
+    "70011": {
+      "id": 70011,
+      "name": "滑翔龙翼",
+      "type": 2,
+      "race": 3,
+      "price": 9,
+      "value": "{\"a\": 10, \"b\": 50}",
+      "desc": "打出攻击力大于10的龙牌时，倍率+50",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862645599_716aced2dc.png"
+    },
+    "70012": {
+      "id": 70012,
+      "name": "走私商肖像",
+      "type": 1,
+      "race": 3,
+      "price": 3,
+      "value": "{}",
+      "desc": "打出龙牌后，攻击力最高的龙牌回到手牌",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862646433_7b63706af2.png"
+    },
+    "70013": {
+      "id": 70013,
+      "name": "参训证书",
+      "type": 1,
+      "race": 3,
+      "price": 3,
+      "value": "{}",
+      "desc": "打出龙牌时，将其中最低的攻击力添加至倍率",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862644249_320a86cdac.png"
+    },
+    "70014": {
+      "id": 70014,
+      "name": "口袋工厂",
+      "type": 1,
+      "race": 3,
+      "price": 3,
+      "value": "{\"a\": 1, \"b\": 50}",
+      "desc": "打出攻击力为1的龙牌时，攻击力+50",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862644581_40cef4406c.png"
+    },
+    "70015": {
+      "id": 70015,
+      "name": "慷慨护符",
+      "type": 1,
+      "race": 3,
+      "price": 3,
+      "value": "{\"a\": 10, \"b\": 2}",
+      "desc": "打出攻击力大于10的龙牌时，获得2金币",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862645388_db195e20e2.png"
+    },
+    "70016": {
+      "id": 70016,
+      "name": "幽影药剂",
+      "type": 1,
+      "race": 5,
+      "price": 5,
+      "value": "{\"a\": 1000, \"b\": 2}",
+      "desc": "高牌牌型攻击力+1000，手牌上限-2",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862645183_d98dd26210.png"
+    },
+    "70017": {
+      "id": 70017,
+      "name": "针织阳鳃鱼人",
+      "type": 2,
+      "race": 2,
+      "price": 7,
+      "value": "{\"a\": 10}",
+      "desc": "若手牌中只有鱼人牌，则倍率×10",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862680299_461fbf692a.png"
+    },
+    "70018": {
+      "id": 70018,
+      "name": "黑客鱼人肖像",
+      "type": 2,
+      "race": 2,
+      "price": 7,
+      "value": "{\"a\": 50}",
+      "desc": "每打出1次顺子牌型，下次打出顺子攻击力+50（当前为+n攻击力）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862681646_dd0bb30f16.png"
+    },
+    "70019": {
+      "id": 70019,
+      "name": "鱼的肖像",
+      "type": 2,
+      "race": 2,
+      "price": 7,
+      "value": "{}",
+      "desc": "打出鱼人牌时，获得上次出牌中所有鱼人牌的攻击力总和（当前为+n攻击力）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862680713_34d18945d8.png"
+    },
+    "70020": {
+      "id": 70020,
+      "name": "鱼人语实用手册",
+      "type": 1,
+      "race": 2,
+      "price": 5,
+      "value": "{}",
+      "desc": "打出鱼人牌时，每只鱼人攻击力增加“留在手牌中最高的鱼人牌攻击力数值”",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862680504_0254b1252f.png"
+    },
+    "70021": {
+      "id": 70021,
+      "name": "召唤之球",
+      "type": 1,
+      "race": 2,
+      "price": 3,
+      "value": "{\"a\": 1}",
+      "desc": "打出鱼人牌后，抽1张鱼人牌",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862679374_629b9db7e0.png"
+    },
+    "70022": {
+      "id": 70022,
+      "name": "芬利的头盔",
+      "type": 1,
+      "race": 2,
+      "price": 5,
+      "value": "{\"b\": 20}",
+      "desc": "每弃掉1张鱼人牌，下次出牌倍率+20（当前为+n倍率）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862679960_c7e1dd88b7.png"
+    },
+    "70023": {
+      "id": 70023,
+      "name": "帕格的鱼竿",
+      "type": 1,
+      "race": 2,
+      "price": 3,
+      "value": "{}",
+      "desc": "奇数或偶数序列的鱼人牌也作为顺子，例如：1、3、5、7、9",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862679603_871b4035b9.png"
+    },
+    "70024": {
+      "id": 70024,
+      "name": "鲍勃摇头玩偶",
+      "type": 1,
+      "race": 2,
+      "price": 3,
+      "value": "{}",
+      "desc": "攻击力小于3的鱼人牌从牌库移除",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862681196_8f9214d4f7.png"
+    },
+    "70025": {
+      "id": 70025,
+      "name": "铁炉堡锻砧",
+      "type": 2,
+      "race": 4,
+      "price": 9,
+      "value": "{\"b\": 0.5, \"c\": 1}",
+      "desc": "每获得过1次机械牌，获得X0.5倍率（当前为Xn倍率）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862637978_ba05046a3e.png"
+    },
+    "70026": {
+      "id": 70026,
+      "name": "摇滚音乐盒",
+      "type": 2,
+      "race": 4,
+      "price": 7,
+      "value": "{}",
+      "desc": "打出机械牌时，倍率乘以“手牌中机械牌数量”",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862636086_7c5021e28c.png"
+    },
+    "70027": {
+      "id": 70027,
+      "name": "自动机肖像",
+      "type": 2,
+      "race": 4,
+      "price": 7,
+      "value": "{\"a\": 12, \"b\": 60}",
+      "desc": "打出攻击力为12的机械牌时，倍率+60",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862636948_5df2c1265b.png"
+    },
+    "70028": {
+      "id": 70028,
+      "name": "调酒机器人的油壶",
+      "type": 1,
+      "race": 4,
+      "price": 3,
+      "value": "{\"a\": 2}",
+      "desc": "每次弃牌后，获得2张本次弃牌中攻击力最高的机械牌",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862637159_f232301bfa.png"
+    },
+    "70029": {
+      "id": 70029,
+      "name": "布林顿的太阳镜",
+      "type": 1,
+      "race": 4,
+      "price": 3,
+      "value": "{}",
+      "desc": "若对子或三连中包含机械牌，则获得其复制加入手牌",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862635645_3b5bd5a993.png"
+    },
+    "70030": {
+      "id": 70030,
+      "name": "电磁装置",
+      "type": 1,
+      "race": 4,
+      "price": 3,
+      "value": "{\"a\": [30042, 30043, 30044, 30045, 30046, 30047, 30048, 30049, 30050, 30051, 30052, 30053, 30054]}",
+      "desc": "每次抽牌前，获得随机攻击力的机械牌加入手牌直至上限",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862636438_845cbd00a0.png"
+    },
+    "70031": {
+      "id": 70031,
+      "name": "黄金残片",
+      "type": 1,
+      "race": 4,
+      "price": 3,
+      "value": "{\"a\": 5}",
+      "desc": "打出的牌型中有机械牌时，获得+5金币",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862638307_3427ed851b.png"
+    },
+    "70032": {
+      "id": 70032,
+      "name": "达卡莱肖像",
+      "type": 1,
+      "race": 4,
+      "price": 5,
+      "value": "{\"a\": 2}",
+      "desc": "打出的机械牌攻击力结算两次",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862637628_34085449f5.png"
+    },
+    "70033": {
+      "id": 70033,
+      "name": "诈骗犯肖像",
+      "type": 2,
+      "race": 5,
+      "price": 25,
+      "value": "{}",
+      "desc": "售出此饰品后，下个首领的技能不生效",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862654986_9bd93b0555.png"
+    },
+    "70034": {
+      "id": 70034,
+      "name": "黄金吊坠",
+      "type": 2,
+      "race": 5,
+      "price": 9,
+      "value": "{}",
+      "desc": "战斗结算后，每拥有5金币，额外获得1金币",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862655399_7f27ee349d.png"
+    },
+    "70035": {
+      "id": 70035,
+      "name": "瓦德拉肯风铃",
+      "type": 2,
+      "race": 5,
+      "price": 7,
+      "value": "{\"a\": 3}",
+      "desc": "若打出的牌型在本场战斗中使用过，则倍率X3",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862654750_0bd29ac8fb.png"
+    },
+    "70036": {
+      "id": 70036,
+      "name": "强能魔镜",
+      "type": 2,
+      "race": 5,
+      "price": 9,
+      "value": "{\"a\": 1, \"b\": 3}",
+      "desc": "每拥有1个大饰品，则增加 X3的倍率",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862654180_7b0f81f218.png"
+    },
+    "70037": {
+      "id": 70037,
+      "name": "召唤号角",
+      "type": 2,
+      "race": 5,
+      "price": 7,
+      "value": "{\"a\": 2, \"b\": 1}",
+      "desc": "出牌时，倍率乘以“打出的类型数量”",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862653814_43316ce03c.png"
+    },
+    "70038": {
+      "id": 70038,
+      "name": "映象吊坠",
+      "type": 2,
+      "race": 5,
+      "price": 9,
+      "value": "{}",
+      "desc": "将2张融合怪洗入牌库，它们不计攻击力，但可帮助凑成最佳牌型",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862654404_fbaec41714.png"
+    },
+    "70039": {
+      "id": 70039,
+      "name": "点金补给",
+      "type": 1,
+      "race": 5,
+      "price": 5,
+      "value": "{}",
+      "desc": "战斗结束时，获得4金币",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862662806_6413536b2e.png"
+    },
+    "70040": {
+      "id": 70040,
+      "name": "纪念品货架",
+      "type": 1,
+      "race": 5,
+      "price": 5,
+      "value": "{}",
+      "desc": "每次在商店购买的第一个饰品免费",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862663019_be02897415.png"
+    },
+    "70041": {
+      "id": 70041,
+      "name": "铜须肖像",
+      "type": 1,
+      "race": 5,
+      "price": 3,
+      "value": "{\"a\": 15}",
+      "desc": "打出对子牌型时，倍率+15",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862663487_4974a27559.png"
+    },
+    "70042": {
+      "id": 70042,
+      "name": "旅途兑换券",
+      "type": 1,
+      "race": 5,
+      "price": 3,
+      "value": "{\"a\": 15}",
+      "desc": "打出三连牌型时，倍率+15",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862662478_198359e5a9.png"
+    },
+    "70043": {
+      "id": 70043,
+      "name": "魅音排萧",
+      "type": 1,
+      "race": 5,
+      "price": 3,
+      "value": "{\"a\": 20}",
+      "desc": "打出顺子牌型时，倍率+20",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862663905_8d9e5a0866.png"
+    },
+    "70044": {
+      "id": 70044,
+      "name": "携手同线",
+      "type": 1,
+      "race": 5,
+      "price": 3,
+      "value": "{\"a\": 25}",
+      "desc": "打出同花牌型时，倍率+25",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862661736_c95d6cf0f4.png"
+    },
+    "70045": {
+      "id": 70045,
+      "name": "新潮眼罩",
+      "type": 1,
+      "race": 5,
+      "price": 3,
+      "value": "{\"a\": 15}",
+      "desc": "打出5张牌时，倍率+15",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862662083_f6e657e438.png"
+    },
+    "70046": {
+      "id": 70046,
+      "name": "馆长标签",
+      "type": 1,
+      "race": 5,
+      "price": 3,
+      "value": "{}",
+      "desc": "凑同花时，野兽和鱼人视为同一类型，龙和机械视为同一类型",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862663695_41f3207e43.png"
+    },
+    "70047": {
+      "id": 70047,
+      "name": "魔法路标",
+      "type": 1,
+      "race": 5,
+      "price": 3,
+      "value": "{\"a\": 3, \"b\":3}",
+      "desc": "本次旅程中，每次出牌结算倍率+3，每次弃牌结算倍率-3（当前为+n倍率）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862664367_752e46067d.png"
+    },
+    "70048": {
+      "id": 70048,
+      "name": "麦迪文之书",
+      "type": 1,
+      "race": 5,
+      "price": 5,
+      "value": "{}",
+      "desc": "倍率增加“该牌型在本次旅程中已打出的次数”（当前为+n倍率）",
+      "equip_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260108\\/1767862664830_2fd632562a.png"
+    }
+  },
+  "task": {
+    "90001": {
+      "id": 90001,
+      "task_type": 1,
+      "task_name": "完成2场传统模式或酒馆战棋对战",
+      "reward_count": 200,
+      "task_target": 2,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90002": {
+      "id": 90002,
+      "task_type": 1,
+      "task_name": "赢得1场传统模式或酒馆战棋对战",
+      "reward_count": 200,
+      "task_target": 1,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90003": {
+      "id": 90003,
+      "task_type": 1,
+      "task_name": "使用恶魔猎手、猎人、术士完成2场对战",
+      "reward_count": 200,
+      "task_target": 2,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90004": {
+      "id": 90004,
+      "task_type": 1,
+      "task_name": "使用死亡骑士、德鲁伊、战士完成2场对战",
+      "reward_count": 200,
+      "task_target": 2,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90005": {
+      "id": 90005,
+      "task_type": 1,
+      "task_name": "使用猎人、法师、潜行者完成2场对战",
+      "reward_count": 200,
+      "task_target": 2,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90006": {
+      "id": 90006,
+      "task_type": 1,
+      "task_name": "使用德鲁伊、圣骑士、牧师完成2场对战",
+      "reward_count": 200,
+      "task_target": 2,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90007": {
+      "id": 90007,
+      "task_type": 1,
+      "task_name": "使用死亡骑士、法师、德鲁伊完成2场对战",
+      "reward_count": 200,
+      "task_target": 2,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90008": {
+      "id": 90008,
+      "task_type": 1,
+      "task_name": "使用圣骑士、萨满祭司、法师完成2场对战",
+      "reward_count": 200,
+      "task_target": 2,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90009": {
+      "id": 90009,
+      "task_type": 1,
+      "task_name": "使用恶魔猎手、牧师、圣骑士 完成2场对战",
+      "reward_count": 200,
+      "task_target": 2,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90010": {
+      "id": 90010,
+      "task_type": 1,
+      "task_name": "在传统模式中使用30张牌",
+      "reward_count": 200,
+      "task_target": 30,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90011": {
+      "id": 90011,
+      "task_type": 1,
+      "task_name": "进行30个回合，标准与狂野模式*2",
+      "reward_count": 200,
+      "task_target": 30,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90012": {
+      "id": 90012,
+      "task_type": 1,
+      "task_name": "使用10次英雄技能，标准与狂野模式*2",
+      "reward_count": 200,
+      "task_target": 10,
+      "task_mode": 4,
+      "play_count": 2
+    },
+    "90013": {
+      "id": 90013,
+      "task_type": 1,
+      "task_name": "在芬利牌任意模式中击败1位带技能的首领",
+      "reward_count": 200,
+      "task_target": 1,
+      "task_mode": 3,
+      "play_count": 2
+    },
+    "90014": {
+      "id": 90014,
+      "task_type": 1,
+      "task_name": "在芬利牌任意模式中造成300点伤害",
+      "reward_count": 200,
+      "task_target": 300,
+      "task_mode": 3,
+      "play_count": 2
+    },
+    "90015": {
+      "id": 90015,
+      "task_type": 2,
+      "task_name": "赢得5场传统模式或酒馆战棋对战",
+      "reward_count": 300,
+      "task_target": 5,
+      "task_mode": 4,
+      "play_count": 4
+    },
+    "90016": {
+      "id": 90016,
+      "task_type": 2,
+      "task_name": "使用20次英雄技能，标准与狂野模式*2",
+      "reward_count": 300,
+      "task_target": 20,
+      "task_mode": 4,
+      "play_count": 4
+    },
+    "90017": {
+      "id": 90017,
+      "task_type": 2,
+      "task_name": "在传统模式中使用50张牌",
+      "reward_count": 300,
+      "task_target": 50,
+      "task_mode": 4,
+      "play_count": 4
+    },
+    "90018": {
+      "id": 90018,
+      "task_type": 2,
+      "task_name": "进行100个回合，标准与狂野模式*2",
+      "reward_count": 300,
+      "task_target": 100,
+      "task_mode": 4,
+      "play_count": 4
+    },
+    "90020": {
+      "id": 90020,
+      "task_type": 4,
+      "task_name": "通关芬利牌标准第1关",
+      "reward_count": 300,
+      "task_target": 1,
+      "task_mode": 3,
+      "play_count": 0
+    },
+    "90021": {
+      "id": 90021,
+      "task_type": 4,
+      "task_name": "通关芬利牌标准第2关",
+      "reward_count": 300,
+      "task_target": 1,
+      "task_mode": 3,
+      "play_count": 0
+    },
+    "90022": {
+      "id": 90022,
+      "task_type": 4,
+      "task_name": "通关芬利牌标准第3关",
+      "reward_count": 300,
+      "task_target": 1,
+      "task_mode": 3,
+      "play_count": 0
+    },
+    "90023": {
+      "id": 90023,
+      "task_type": 4,
+      "task_name": "通关芬利牌标准第4关",
+      "reward_count": 300,
+      "task_target": 1,
+      "task_mode": 3,
+      "play_count": 0
+    },
+    "90024": {
+      "id": 90024,
+      "task_type": 4,
+      "task_name": "通关芬利牌标准第5关",
+      "reward_count": 300,
+      "task_target": 1,
+      "task_mode": 3,
+      "play_count": 0
+    },
+    "90025": {
+      "id": 90025,
+      "task_type": 4,
+      "task_name": "通关芬利牌标准第6关",
+      "reward_count": 300,
+      "task_target": 1,
+      "task_mode": 3,
+      "play_count": 0
+    }
+  },
+  "reward": {
+    "110001": {
+      "goods_id": "110001",
+      "goods_name": "螭虎拉希奥表情包和两枚战棋代币",
+      "pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260127\\/1769516935274_4d1b54e884.png",
+      "main_pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260127\\/1769516935298_e829188b47.png",
+      "user_limit_count": 1,
+      "goods_price": 500,
+      "pic_url_hover": "",
+      "pic_url_active": "",
+      "reward_count": 0
+    },
+    "110002": {
+      "goods_id": "110002",
+      "goods_name": "两包穿越时间流卡牌包",
+      "pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768381864487_6ab10921bd.png",
+      "main_pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768380244261_3be5b49818.png",
+      "user_limit_count": 1,
+      "goods_price": 1500,
+      "pic_url_hover": "",
+      "pic_url_active": "",
+      "reward_count": 0
+    },
+    "110003": {
+      "goods_id": "110003",
+      "goods_name": "两张旅店通票",
+      "pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768381864507_acde0af0d6.png",
+      "main_pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768381233927_e196033413.png",
+      "user_limit_count": 1,
+      "goods_price": 3000,
+      "pic_url_hover": "",
+      "pic_url_active": "",
+      "reward_count": 0
+    },
+    "110004": {
+      "goods_id": "110004",
+      "goods_name": "两包穿越时间流卡牌包",
+      "pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768381864487_6ab10921bd.png",
+      "main_pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768380244261_3be5b49818.png",
+      "user_limit_count": 1,
+      "goods_price": 5000,
+      "pic_url_hover": "",
+      "pic_url_active": "",
+      "reward_count": 0
+    },
+    "110005": {
+      "goods_id": "110005",
+      "goods_name": "英雄皮肤嘲风望月露娜拉和两包穿越时间流卡牌包",
+      "pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768381864540_3099e5578e.png",
+      "main_pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768380244246_97032152c0.png",
+      "user_limit_count": 1,
+      "goods_price": 6000,
+      "pic_url_hover": "",
+      "pic_url_active": "",
+      "reward_count": 0
+    },
+    "110006": {
+      "goods_id": "110006",
+      "goods_name": "狻猊焚香幸运币和一张旅店通票",
+      "pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768381864559_e9b7b61903.png",
+      "main_pic_url": "https:\\/\\/hs.res.netease.com\\/images\\/20260114\\/1768380244231_ee77f95352.png",
+      "user_limit_count": 1,
+      "goods_price": 7000,
+      "pic_url_hover": "",
+      "pic_url_active": "",
+      "reward_count": 0
+    }
+  },
+  "detail": {
+    "80001": {
+      "goods_id": "80001",
+      "goods_name": "螭虎拉希奥表情包",
+      "user_limit_count": 1
+    },
+    "80002": {
+      "goods_id": "80002",
+      "goods_name": "2枚战棋代币",
+      "user_limit_count": 1
+    },
+    "80003": {
+      "goods_id": "80003",
+      "goods_name": "两包穿越时间流卡牌包",
+      "user_limit_count": 1
+    },
+    "80004": {
+      "goods_id": "80004",
+      "goods_name": "旅店通票*1",
+      "user_limit_count": 1
+    },
+    "80005": {
+      "goods_id": "80005",
+      "goods_name": "英雄皮肤嘲风望月露娜拉",
+      "user_limit_count": 1
+    },
+    "80006": {
+      "goods_id": "80006",
+      "goods_name": "狻猊焚香幸运币",
+      "user_limit_count": 1
+    },
+    "80007": {
+      "goods_id": "80007",
+      "goods_name": "旅店通票*1",
+      "user_limit_count": 1
+    },
+    "80008": {
+      "goods_id": "80008",
+      "goods_name": "两包穿越时间流卡牌包",
+      "user_limit_count": 1
+    },
+    "80009": {
+      "goods_id": "80009",
+      "goods_name": "两包穿越时间流卡牌包",
+      "user_limit_count": 1
+    },
+    "80010": {
+      "goods_id": "80010",
+      "goods_name": "旅店通票*1",
+      "user_limit_count": 1
+    }
+  }
+}
